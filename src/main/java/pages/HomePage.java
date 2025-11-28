@@ -38,5 +38,5 @@ public class HomePage {
     }
     public InfiniteScrollPage clickInfiniteScroll() {
         clickLink("Infinite scroll");
-    }
+    };
 }
