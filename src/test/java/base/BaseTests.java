@@ -25,10 +25,10 @@ public class BaseTests {
     public void beforeMethod() {
         driver.get("https://bonigarcia.dev/selenium-webdriver-java/");
     }
-//    @AfterClass //
-//    public void tearDown() {
-//    driver.quit();
-//    }
+   @AfterClass
+  public void tearDown() {
+   driver.quit();
+    }
     void main() {
         BaseTests test = new BaseTests();
         test.setUp();

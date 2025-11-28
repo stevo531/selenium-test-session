@@ -24,4 +24,19 @@ public class HomePage {
         clickLink("Web form");
         return new WebFormPage(driver);
     }
+    public DropDownMenu clickDropDownMenu() {
+        clickLink("Dropdown menu");
+        return new DropDownMenu(driver);
+    }
+    public DialogBoxesPage clickDialogBoxes() {
+        clickLink("Dialog boxes");
+        return new DialogBoxesPage(driver);
+    }
+    public LoadingImagesPage clickLoadingImages() {
+        clickLink("Loading images");
+        return new LoadingImagesPage(driver);
+    }
+    public InfiniteScrollPage clickInfiniteScroll() {
+        clickLink("Infinite scroll");
+    }
 }
