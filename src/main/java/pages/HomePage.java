@@ -38,5 +38,6 @@ public class HomePage {
     }
     public InfiniteScrollPage clickInfiniteScroll() {
         clickLink("Infinite scroll");
+        return new InfiniteScrollPage(driver);
     };
 }
